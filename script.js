@@ -1,0 +1,1 @@
+const target=new Date("2025-07-06T00:00:00");const c=document.getElementById("count"),cele=document.getElementById("celebrate"),ctx=fx.getContext(document.getElementById("fx").getContext?"2d":"2d");let p=[];setInterval(()=>{let d=target-new Date();if(d>0){c.textContent=d}else{c.style.display="none";cele.style.display="block"}},1000);
